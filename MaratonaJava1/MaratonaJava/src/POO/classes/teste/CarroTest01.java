@@ -1,6 +1,6 @@
-package POO.objeto;
+package POO.classes.teste;
 
-import POO.classes.Carro;
+import POO.classes.dominio.Carro;
 
 public class CarroTest01 {
     public static void main(String[] args) {

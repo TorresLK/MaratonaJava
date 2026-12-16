@@ -1,6 +1,6 @@
-package POO.objeto;
+package POO.classes.teste;
 
-import POO.classes.Professor;
+import POO.classes.dominio.Professor;
 
 public class ProfessorTest01 {
     public static void main(String[] args) {
