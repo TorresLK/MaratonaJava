@@ -1,4 +1,4 @@
-package POO.classes;
+package POO.classes.dominio;
 
 public class Professor {
     public String nome;
